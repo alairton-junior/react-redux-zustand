@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@plugin "tailwind-scrollbar" {
+  nocompatible: true;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
